@@ -2,3 +2,6 @@
 37355
 data.txt
 Proyectos/
+__pycache__/
+*.pyc
+*.sqlite3

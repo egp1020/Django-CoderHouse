@@ -14,8 +14,10 @@ cd IMC            # o la carpeta del proyecto que quieras
 python -m venv .venv
 source .venv/bin/activate
 pip install django
+export DJANGO_SECRET_KEY='<una-clave-larga-y-aleatoria>'
 python manage.py migrate
 python manage.py runserver
 ```
 
-Son proyectos de práctica: `SECRET_KEY` está en `settings.py` y `DEBUG` está activado. No los uses en producción.
+La `SECRET_KEY` se lee de la variable de entorno `DJANGO_SECRET_KEY`. Las bases SQLite locales ya no están en el repositorio: `migrate` crea una nueva.
+Son proyectos de práctica con `DEBUG = True`. No los uses en producción.
